@@ -1,22 +1,66 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <title>
-    <?>
-  </title>
-</head>
-
-<body bgcolor="“#000000”">
-  <div class="container">
-    <div class="text"></div>
-  </div>
-
-  <script src="script.js"></script>
-</body>
-
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#030804" />
+    <title>&lt; ? &gt; — Al Rata Alada</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>&lt; ? &gt; <span>AL RATA ALADA</span></strong>
+      <nav>
+        <button id="lang">[ PT-BR ]</button
+        ><button id="sound" aria-pressed="false">[ SOUND OFF ]</button>
+      </nav>
+    </header>
+    <main>
+      <canvas width="480" height="580" aria-hidden="true"></canvas>
+      <section>
+        <div id="trace" aria-hidden="true"></div>
+        <button id="skip">[ SKIP ]</button>
+        <article hidden aria-live="off">
+          <div id="tag"></div>
+          <h1 tabindex="-1"></h1>
+          <div id="challenge">
+            <p id="demand"></p>
+            <form autocomplete="off">
+              <label for="answer">&gt;&gt;</label>
+              <input
+                id="answer"
+                aria-label="Answer"
+                maxlength="64"
+                spellcheck="false"
+                autocapitalize="off"
+                enterkeyhint="send"
+              />
+              <button id="send"></button>
+            </form>
+            <output aria-live="polite"></output>
+            <button id="hint"></button>
+          </div>
+          <div id="ending" hidden>
+            <p id="last"></p>
+            <a
+              href="https://www.rataalada.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >www.rataalada.com ↗</a
+            >
+            <button id="again"></button>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <span><i></i> <span id="status">CONNECTING</span></span
+      ><span id="counter"></span><span>GOTHAM // 03.04.22</span>
+    </footer>
+    <noscript>Enable JavaScript to open the terminal.</noscript>
+  </body>
 </html>

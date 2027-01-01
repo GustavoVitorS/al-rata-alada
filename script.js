@@ -1,6 +1,5 @@
 "use strict";
 const $ = (s) => document.querySelector(s);
-const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const glyphs = "!?/<>#_+*^0198:";
 const pick = () => glyphs[Math.floor(Math.random() * glyphs.length)];
 const messages = {
@@ -93,10 +92,6 @@ function decode(line) {
   cancelAnimationFrame(animation);
   const title = $("h1");
   title.setAttribute("aria-label", line);
-  if (reduced.matches) {
-    title.textContent = line;
-    return;
-  }
   const start = performance.now();
   function draw(now) {
     const n = Math.floor((now - start) / 18);
@@ -151,7 +146,6 @@ function start() {
   $("article").hidden = true;
   $("#skip").hidden = false;
   controls();
-  if (reduced.matches) return show();
   let n = 0;
   function step() {
     $("#trace").textContent = msg().trace.slice(0, ++n).join("\n");
@@ -300,12 +294,8 @@ let artTimer;
 function refresh() {
   clearInterval(artTimer);
   symbol();
-  if (!reduced.matches && !document.hidden)
+  if (!document.hidden)
     artTimer = setInterval(() => symbol(performance.now()), 110);
 }
-reduced.onchange = () => {
-  refresh();
-  show();
-};
 document.onvisibilitychange = refresh;
 refresh();

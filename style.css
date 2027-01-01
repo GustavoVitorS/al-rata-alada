@@ -312,9 +312,3 @@ i {
     padding: 6px 0;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  *,
-  body:before {
-    animation: none !important;
-  }
-}

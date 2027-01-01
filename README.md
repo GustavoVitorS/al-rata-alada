@@ -15,7 +15,7 @@ An unofficial fan tribute to *The Batman* (2022) by [Gustavo Vitor](https://gith
 3. Type your answer and press **Enter** or **Send**. Both languages work in either interface.
 4. Try the two hints if you get stuck. You can retry as often as you like.
 
-The sound button enables short synthesized terminal tones. Audio starts muted. The reduced motion preference skips the startup sequence and freezes the animated symbol.
+The sound button enables short synthesized terminal tones. Audio starts muted. The terminal starts automatically. Select **Skip** to jump to the riddle.
 
 ## Mobile Layout
 
